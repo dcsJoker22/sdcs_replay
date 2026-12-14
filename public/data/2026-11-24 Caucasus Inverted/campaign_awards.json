@@ -1,0 +1,2102 @@
+{
+  "campaign": "2026-11-24 Caucasus Inverted",
+  "generated": "2026-12-14T00:04:02Z",
+  "sessions": 75,
+  "players": {
+    "-=SerGun=-": {
+      "coalition": "red",
+      "flights": 79,
+      "aa_kills_human": 5,
+      "aa_kills_ai": 1,
+      "ag_kills": 190,
+      "gg_kills": 321,
+      "routes_set": 1404,
+      "farps_built": 0,
+      "weapons_fired": {
+        "120_EXPL_F1_120mm_HE": 24,
+        "AGM_114": 133,
+        "AGM_114K": 34,
+        "AGM_65D": 108,
+        "AGM_88": 14,
+        "AGR_20_M282": 47,
+        "AIM_120C": 19,
+        "AIM_9X": 1,
+        "C_8": 192,
+        "FIM_92C": 6,
+        "GBU_12": 72,
+        "GBU_38": 12,
+        "OFL_120F2_AP": 73,
+        "P_9M117": 12,
+        "REFLEX": 21,
+        "UOF_17_100HE": 20,
+        "ZTZ_125_AP": 374,
+        "ZTZ_125_HE": 115
+      },
+      "weapons_total": 1277
+    },
+    "-D-E-O-": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 4
+      },
+      "weapons_total": 4
+    },
+    "101-Tunay": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "101chemisTR61": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "3S JLB": {
+      "coalition": "red",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "527 - Flying Annoyance": {
+      "coalition": "red",
+      "flights": 6,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_54C_Mk47": 1,
+        "AT_6": 1,
+        "RB75T": 2
+      },
+      "weapons_total": 4
+    },
+    "<09>Saulot": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 3,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 6,
+        "CBU_97": 1,
+        "GBU_31_V_3B": 1,
+        "GBU_54_V_1B": 3
+      },
+      "weapons_total": 11
+    },
+    "<09>Wawar": {
+      "coalition": "blue",
+      "flights": 28,
+      "aa_kills_human": 9,
+      "aa_kills_ai": 3,
+      "ag_kills": 34,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 7,
+        "AGM_114K": 6,
+        "AIM_120C": 66,
+        "CBU_97": 6,
+        "GBU_12": 4,
+        "GBU_54_V_1B": 91
+      },
+      "weapons_total": 180
+    },
+    "<09>lewille": {
+      "coalition": null,
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "AGOSTINO": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65D": 7
+      },
+      "weapons_total": 7
+    },
+    "Ali you're a nice guy": {
+      "coalition": "red",
+      "flights": 9,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "Vikhr_M": 1
+      },
+      "weapons_total": 1
+    },
+    "Ariel-1": {
+      "coalition": "red",
+      "flights": 19,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 3,
+      "ag_kills": 26,
+      "gg_kills": 22,
+      "routes_set": 205,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_154A": 2,
+        "AGM_88": 18,
+        "AIM_120C": 31,
+        "CBU_105": 13,
+        "C_8OFP2": 80,
+        "GBU_31": 6,
+        "GBU_38": 18,
+        "P_9M117": 5,
+        "REFLEX": 14,
+        "SA9M311": 14,
+        "UOF_17_100HE": 17,
+        "ZTZ_125_AP": 28,
+        "ZTZ_125_HE": 75
+      },
+      "weapons_total": 321
+    },
+    "Attila": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Avik": {
+      "coalition": "blue",
+      "flights": 5,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 5,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 16,
+        "AGM_88": 3,
+        "HYDRA_70_M151_M433": 30
+      },
+      "weapons_total": 49
+    },
+    "B7RSA": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_154A": 5,
+        "GBU_12": 1
+      },
+      "weapons_total": 6
+    },
+    "Balt": {
+      "coalition": "blue",
+      "flights": 213,
+      "aa_kills_human": 30,
+      "aa_kills_ai": 3,
+      "ag_kills": 429,
+      "gg_kills": 9,
+      "routes_set": 532,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 349,
+        "AGM_114K": 318,
+        "AGM_88": 43,
+        "AIM_120C": 113,
+        "AIM_9X": 12,
+        "FIM_92C": 9,
+        "HYDRA_70_M151": 202,
+        "KDA_35_HE": 212,
+        "M256_120_AP": 5,
+        "ROLAND_R": 1
+      },
+      "weapons_total": 1264
+    },
+    "Basick": {
+      "coalition": "red",
+      "flights": 8,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 1,
+      "routes_set": 10,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 4,
+        "C_8OFP2": 120,
+        "FIM_92C": 1,
+        "REFLEX": 1,
+        "ZTZ_125_HE": 4
+      },
+      "weapons_total": 130
+    },
+    "Bit": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 1,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 2
+      },
+      "weapons_total": 2
+    },
+    "Blade": {
+      "coalition": "blue",
+      "flights": 6,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 2,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114K": 3
+      },
+      "weapons_total": 3
+    },
+    "Blasdelezo": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 2
+      },
+      "weapons_total": 2
+    },
+    "Brainstorm": {
+      "coalition": "red",
+      "flights": 86,
+      "aa_kills_human": 6,
+      "aa_kills_ai": 0,
+      "ag_kills": 201,
+      "gg_kills": 42,
+      "routes_set": 1289,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 175,
+        "AGM_114K": 5,
+        "AGM_65D": 6,
+        "AIM_120C": 26,
+        "CBU_105": 40,
+        "GBU_12": 24,
+        "GBU_24": 8,
+        "GBU_31_V_3B": 8,
+        "GBU_38": 13,
+        "HYDRA_70_M257": 52,
+        "P_9M117": 1,
+        "REFLEX": 6,
+        "SA9M311": 1,
+        "UOF_17_100HE": 5,
+        "ZTZ_125_AP": 32,
+        "ZTZ_125_HE": 13
+      },
+      "weapons_total": 415
+    },
+    "Brigand 22/cameron": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "CASPER": {
+      "coalition": "red",
+      "flights": 85,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 5,
+      "ag_kills": 124,
+      "gg_kills": 0,
+      "routes_set": 19,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 196,
+        "AGM_65D": 19,
+        "AGM_88": 44,
+        "AGR_20_M282": 12,
+        "AIM_120C": 14,
+        "AIM_54C_Mk47": 3,
+        "CBU_105": 4,
+        "GBU_31": 6,
+        "GBU_38": 16,
+        "HYDRA_70_M151_M433": 88,
+        "Mk_84": 2
+      },
+      "weapons_total": 404
+    },
+    "Capt. Sal Peter": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Com": {
+      "coalition": "red",
+      "flights": 5,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 1,
+      "routes_set": 29,
+      "farps_built": 2,
+      "weapons_fired": {
+        "GBU_38": 6,
+        "OFL_120F2_AP": 2
+      },
+      "weapons_total": 8
+    },
+    "Comu": {
+      "coalition": "red",
+      "flights": 57,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 36,
+      "gg_kills": 17,
+      "routes_set": 150,
+      "farps_built": 0,
+      "weapons_fired": {
+        "120_EXPL_F1_120mm_HE": 4,
+        "AGM_114": 64,
+        "AGM_154A": 2,
+        "AIM_120C": 18,
+        "GBU_38": 31,
+        "OFL_120F2_AP": 3,
+        "P_9M117": 1,
+        "UOF_17_100HE": 1,
+        "ZTZ_125_AP": 9,
+        "ZTZ_125_HE": 7
+      },
+      "weapons_total": 140
+    },
+    "Cpa": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "GBU_54_V_1B": 1
+      },
+      "weapons_total": 1
+    },
+    "DEKER": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "DTS_Maton": {
+      "coalition": "blue",
+      "flights": 18,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 19,
+      "gg_kills": 39,
+      "routes_set": 293,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 27,
+        "AGM_65H": 7,
+        "AGM_88": 4,
+        "AIM_120C": 3,
+        "CBU_105": 2,
+        "GBU_38": 12,
+        "M256_120_AP": 30,
+        "M256_120_HE": 12,
+        "MIM_72G": 5,
+        "TOW2": 21
+      },
+      "weapons_total": 123
+    },
+    "Darko 1-1": {
+      "coalition": "red",
+      "flights": 43,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 4,
+      "ag_kills": 39,
+      "gg_kills": 10,
+      "routes_set": 302,
+      "farps_built": 0,
+      "weapons_fired": {
+        "2A46M_125_AP": 10,
+        "AGM_114": 26,
+        "AGM_114K": 14,
+        "AGM_65D": 39,
+        "AGM_88": 12,
+        "AIM_120C": 8,
+        "AIM_9X": 1,
+        "FIM_92C": 2,
+        "ZTZ_125_AP": 34
+      },
+      "weapons_total": 146
+    },
+    "Darkstar 1-1": {
+      "coalition": "blue",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Darkstar 2-1": {
+      "coalition": "blue",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Delta 1-1 - Dude": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_54C_Mk60": 2
+      },
+      "weapons_total": 2
+    },
+    "Dutch Falcon": {
+      "coalition": "blue",
+      "flights": 15,
+      "aa_kills_human": 4,
+      "aa_kills_ai": 0,
+      "ag_kills": 3,
+      "gg_kills": 0,
+      "routes_set": 1,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114K": 6,
+        "AIM_120C": 17,
+        "HYDRA_70_M151": 38
+      },
+      "weapons_total": 61
+    },
+    "Eagle": {
+      "coalition": "blue",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 1,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "EugeneH": {
+      "coalition": "blue",
+      "flights": 44,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 58,
+      "gg_kills": 16,
+      "routes_set": 472,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 71,
+        "AGM_114K": 33,
+        "AIM_120C": 28,
+        "Ataka_9M120": 7,
+        "C_8": 216,
+        "GAR-8": 2,
+        "HESH_105": 2,
+        "KDA_35_HE": 327,
+        "M256_120_AP": 26,
+        "M256_120_HE": 24,
+        "M68_105_AP": 2,
+        "MIM_72G": 3,
+        "TOW2": 1
+      },
+      "weapons_total": 742
+    },
+    "FC-Viktor": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 1
+      },
+      "weapons_total": 1
+    },
+    "Faisal": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 2
+      },
+      "weapons_total": 2
+    },
+    "FemboySpanker": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "FlyingDutchie666": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Fxtih": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 1
+      },
+      "weapons_total": 1
+    },
+    "GHOST_69": {
+      "coalition": "red",
+      "flights": 21,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 3,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 17,
+        "AIM_120C": 9,
+        "Vikhr_M": 6,
+        "X_25MP": 4
+      },
+      "weapons_total": 36
+    },
+    "Grisha loves the backdoor": {
+      "coalition": "red",
+      "flights": 14,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 0,
+      "routes_set": 11,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 8,
+        "AIM_120C": 8,
+        "GBU_38": 4
+      },
+      "weapons_total": 20
+    },
+    "Hráč": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 1
+      },
+      "weapons_total": 1
+    },
+    "Igoreksiol": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Imjustthatgood#1": {
+      "coalition": "blue",
+      "flights": 8,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 3,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114K": 5,
+        "CBU_87": 2,
+        "CBU_97": 2,
+        "HYDRA_70_M151": 14,
+        "MK_82AIR": 6
+      },
+      "weapons_total": 29
+    },
+    "JSN": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "SD-10": 5
+      },
+      "weapons_total": 5
+    },
+    "Jagman": {
+      "coalition": "blue",
+      "flights": 8,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_120C": 3,
+        "GBU_38": 3,
+        "OH58D_FIM_92": 1
+      },
+      "weapons_total": 7
+    },
+    "Jenda813": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "ADM_141A": 2,
+        "AGM_88": 4
+      },
+      "weapons_total": 6
+    },
+    "Joker22": {
+      "coalition": "blue",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 2,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "KRIK": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Kax1999": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Kugelhund": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "LOUTRIXPlayer": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Lampas": {
+      "coalition": "red",
+      "flights": 4,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 1,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "P_77": 2
+      },
+      "weapons_total": 2
+    },
+    "Laplplaf": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Lemon1343": {
+      "coalition": "red",
+      "flights": 18,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 7,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 13,
+        "AGM_88": 4,
+        "GBU_38": 4
+      },
+      "weapons_total": 21
+    },
+    "Lukas": {
+      "coalition": "blue",
+      "flights": 4,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 7
+      },
+      "weapons_total": 7
+    },
+    "Lukasto90PL": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_154A": 8
+      },
+      "weapons_total": 8
+    },
+    "MRZ": {
+      "coalition": "red",
+      "flights": 25,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 2,
+      "ag_kills": 10,
+      "gg_kills": 0,
+      "routes_set": 94,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65D": 7,
+        "AGM_65G": 4,
+        "AGR_20A": 3,
+        "AGR_20_M282": 3,
+        "GBU_10": 1,
+        "LS_6": 5,
+        "LS_6_500": 4,
+        "SD-10": 12,
+        "X_25MP": 6,
+        "X_58": 8,
+        "ZTZ_125_AP": 2
+      },
+      "weapons_total": 55
+    },
+    "MozartThrewAFridge": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Newbie9394": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "NightHawk": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "No.602-visioto [LO-V]": {
+      "coalition": "red",
+      "flights": 4,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "NovoБранец": {
+      "coalition": "red",
+      "flights": 21,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 11,
+      "gg_kills": 1,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114K": 6,
+        "AGM_65D": 10,
+        "CBU_105": 2,
+        "GBU_12": 2,
+        "ZTZ_125_AP": 1
+      },
+      "weapons_total": 21
+    },
+    "OPTIMUS UA": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 1,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 2,
+        "AIM_120C": 5
+      },
+      "weapons_total": 7
+    },
+    "Overdose 1-1": {
+      "coalition": "red",
+      "flights": 6,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 8,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65G": 2,
+        "AGM_88": 4,
+        "AIM_120C": 6,
+        "GBU_31": 2,
+        "GBU_38": 4,
+        "P_27PE": 1
+      },
+      "weapons_total": 19
+    },
+    "Overlord 1-1": {
+      "coalition": "red",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Overlord 2-1": {
+      "coalition": "red",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Patero": {
+      "coalition": "red",
+      "flights": 9,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 5,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 4,
+        "GBU_38": 4,
+        "Vikhr_M": 8
+      },
+      "weapons_total": 16
+    },
+    "Player 1": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Playeris": {
+      "coalition": "red",
+      "flights": 8,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Prad": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Remyga_RMG": {
+      "coalition": "red",
+      "flights": 10,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 8,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 6,
+        "AGM_114K": 10
+      },
+      "weapons_total": 16
+    },
+    "Rozjkeee": {
+      "coalition": "red",
+      "flights": 16,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 18,
+      "gg_kills": 3,
+      "routes_set": 179,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 23,
+        "AGM_88": 8,
+        "AIM_120C": 1,
+        "GBU_38": 5,
+        "Vikhr_M": 4,
+        "ZTZ_125_AP": 1,
+        "ZTZ_125_HE": 3
+      },
+      "weapons_total": 45
+    },
+    "Ryoshu": {
+      "coalition": "red",
+      "flights": 6,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_54C_Mk47": 2
+      },
+      "weapons_total": 2
+    },
+    "SOVA544": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "SPL RafalMazepa": {
+      "coalition": "red",
+      "flights": 50,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 7,
+      "gg_kills": 35,
+      "routes_set": 299,
+      "farps_built": 0,
+      "weapons_fired": {
+        "2A46M_125_HE": 2,
+        "AIM_54C_Mk60": 1,
+        "BK90_MJ2": 4,
+        "LD-10": 2,
+        "P_9M117": 8,
+        "REFLEX": 16,
+        "SA9M311": 3,
+        "SD-10": 2,
+        "Vikhr_M": 17,
+        "X_25MP": 6,
+        "ZTZ_125_AP": 39,
+        "ZTZ_125_HE": 37
+      },
+      "weapons_total": 137
+    },
+    "SPL Roxor": {
+      "coalition": "red",
+      "flights": 16,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65H": 3,
+        "AGM_88": 16,
+        "AIM_120C": 9
+      },
+      "weapons_total": 28
+    },
+    "SPL [ttv]Fair_Player[PL]": {
+      "coalition": "red",
+      "flights": 69,
+      "aa_kills_human": 3,
+      "aa_kills_ai": 7,
+      "ag_kills": 38,
+      "gg_kills": 43,
+      "routes_set": 195,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_154A": 11,
+        "AGM_65D": 45,
+        "AGM_88": 16,
+        "AIM_120": 10,
+        "AIM_120C": 7,
+        "BetAB_500": 2,
+        "C_8": 96,
+        "FIM_92C": 1,
+        "GBU_12": 2,
+        "P_9M117": 4,
+        "REFLEX": 27,
+        "UOF_17_100HE": 1,
+        "Vikhr_M": 11,
+        "ZTZ_125_AP": 60,
+        "ZTZ_125_HE": 35
+      },
+      "weapons_total": 328
+    },
+    "SPL gerul": {
+      "coalition": "red",
+      "flights": 15,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 4,
+      "gg_kills": 2,
+      "routes_set": 1,
+      "farps_built": 0,
+      "weapons_fired": {
+        "BetAB_500": 4,
+        "C_8": 10,
+        "Vikhr_M": 6,
+        "X_25MP": 2,
+        "ZTZ_125_AP": 5,
+        "ZTZ_125_HE": 4
+      },
+      "weapons_total": 31
+    },
+    "SPL gerul - 0ups POINT silent": {
+      "coalition": "red",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "SRALKER": {
+      "coalition": "red",
+      "flights": 18,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 1,
+      "ag_kills": 10,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65D": 3,
+        "AGR_20A": 5,
+        "AIM_54C_Mk60": 3,
+        "GBU_12": 1,
+        "GBU_38": 4,
+        "Vikhr_M": 8,
+        "X_25MP": 2,
+        "Zuni_127": 4
+      },
+      "weapons_total": 30
+    },
+    "Scallion - Cobra": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_54C_Mk60": 2
+      },
+      "weapons_total": 2
+    },
+    "Scorpion 2 7": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65D": 1
+      },
+      "weapons_total": 1
+    },
+    "Seb": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Shadow 2-3 I Jive": {
+      "coalition": "blue",
+      "flights": 5,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 5,
+      "gg_kills": 0,
+      "routes_set": 39,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 9,
+        "AGM_114K": 4,
+        "AGM_154": 4,
+        "AIM_120C": 6
+      },
+      "weapons_total": 23
+    },
+    "Shark[TaktLwG66]": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 2,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Shooter": {
+      "coalition": "blue",
+      "flights": 0,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Shotokan": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "SilverGhost": {
+      "coalition": "red",
+      "flights": 11,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 5,
+      "gg_kills": 0,
+      "routes_set": 7,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 7,
+        "AGM_88": 12,
+        "GBU_12": 6,
+        "GBU_38": 4,
+        "ZTZ_125_AP": 1
+      },
+      "weapons_total": 30
+    },
+    "SniperSS": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Soviet Kitty": {
+      "coalition": "blue",
+      "flights": 101,
+      "aa_kills_human": 16,
+      "aa_kills_ai": 6,
+      "ag_kills": 158,
+      "gg_kills": 1,
+      "routes_set": 523,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 191,
+        "AGM_114K": 11,
+        "AGM_65D": 11,
+        "AGM_65F": 6,
+        "AGM_88": 16,
+        "AIM_120C": 51,
+        "GBU_12": 15,
+        "GBU_38": 50,
+        "HYDRA_70_M151": 96,
+        "HYDRA_70_M229": 48,
+        "KDA_35_HE": 6,
+        "M256_120_AP": 3,
+        "M68_105_AP": 2,
+        "MMagicII": 2,
+        "Mistral": 9,
+        "TOW2": 3
+      },
+      "weapons_total": 520
+    },
+    "Superfire17": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "TheQuallensi": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Thorn(RAP)": {
+      "coalition": "red",
+      "flights": 30,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 4,
+      "ag_kills": 94,
+      "gg_kills": 1,
+      "routes_set": 63,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 92,
+        "AGM_114K": 43,
+        "AGM_65D": 13,
+        "AGM_88": 7,
+        "AIM_120C": 8,
+        "CBU_105": 1,
+        "HYDRA_70_M151": 296,
+        "ZTZ_125_AP": 2
+      },
+      "weapons_total": 462
+    },
+    "Tom Cruise": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Trigger": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 2
+      },
+      "weapons_total": 2
+    },
+    "VPP - Indiglo": {
+      "coalition": "red",
+      "flights": 75,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 6,
+      "gg_kills": 5,
+      "routes_set": 67,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 14,
+        "AGM_88": 26,
+        "AIM_120C": 5,
+        "C_8": 156,
+        "P_73": 3,
+        "ZTZ_125_AP": 28,
+        "ZTZ_125_HE": 18
+      },
+      "weapons_total": 250
+    },
+    "VPP - Predator": {
+      "coalition": "red",
+      "flights": 156,
+      "aa_kills_human": 36,
+      "aa_kills_ai": 13,
+      "ag_kills": 303,
+      "gg_kills": 69,
+      "routes_set": 718,
+      "farps_built": 0,
+      "weapons_fired": {
+        "120_EXPL_F1_120mm_HE": 8,
+        "ADM_141A": 4,
+        "AGM_114": 481,
+        "AGM_65D": 65,
+        "AGM_88": 24,
+        "AGR_20A": 5,
+        "AIM_120C": 78,
+        "AIM_54C_Mk60": 24,
+        "AIM_9X": 6,
+        "Ataka_9M120": 4,
+        "C_8": 168,
+        "FIM_92C": 1,
+        "GBU_24": 4,
+        "GBU_31_V_3B": 12,
+        "HYDRA_70_M151": 20,
+        "HYDRA_70_M229": 222,
+        "MIM_72G": 1,
+        "Mistral": 6,
+        "Mk_84": 4,
+        "OFL_120F2_AP": 1,
+        "P_73": 3,
+        "P_77": 2,
+        "P_9M117": 1,
+        "REFLEX": 6,
+        "UOF_17_100HE": 4,
+        "ZTZ_125_AP": 32,
+        "ZTZ_125_HE": 63
+      },
+      "weapons_total": 1249
+    },
+    "VPP - VOODOO": {
+      "coalition": "red",
+      "flights": 46,
+      "aa_kills_human": 4,
+      "aa_kills_ai": 2,
+      "ag_kills": 57,
+      "gg_kills": 0,
+      "routes_set": 10,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 165,
+        "AGM_154A": 8,
+        "AGM_65D": 8,
+        "AGM_88": 25,
+        "AIM_120C": 26,
+        "C_8": 108,
+        "ZTZ_125_AP": 3
+      },
+      "weapons_total": 343
+    },
+    "VPP - Waqar": {
+      "coalition": "red",
+      "flights": 97,
+      "aa_kills_human": 2,
+      "aa_kills_ai": 3,
+      "ag_kills": 71,
+      "gg_kills": 3,
+      "routes_set": 47,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 223,
+        "AGM_88": 20,
+        "AIM_120C": 23,
+        "C_8": 40,
+        "HYDRA_70_M229": 117,
+        "MIM_72G": 2,
+        "Mistral": 4,
+        "OFL_120F2_AP": 18,
+        "P_27T": 2,
+        "P_73": 1,
+        "ZTZ_125_AP": 10
+      },
+      "weapons_total": 460
+    },
+    "Viper49xx": {
+      "coalition": "blue",
+      "flights": 108,
+      "aa_kills_human": 2,
+      "aa_kills_ai": 1,
+      "ag_kills": 67,
+      "gg_kills": 190,
+      "routes_set": 1742,
+      "farps_built": 0,
+      "weapons_fired": {
+        "ADM_141A": 14,
+        "AGM_114": 27,
+        "AGM_114K": 23,
+        "AGM_65D": 4,
+        "AGM_65F": 39,
+        "AGM_88": 7,
+        "AGR_20_M282": 10,
+        "AIM_120C": 20,
+        "AIM_9X": 2,
+        "Ataka_9M120": 1,
+        "C_8": 4,
+        "C_8OFP2": 80,
+        "GBU_12": 4,
+        "GBU_38": 97,
+        "KDA_35_HE": 843,
+        "M256_120_AP": 415,
+        "M256_120_HE": 54,
+        "M68_105_AP": 3,
+        "MIM_72G": 3,
+        "TOW2": 1
+      },
+      "weapons_total": 1651
+    },
+    "VlasGTM": {
+      "coalition": "red",
+      "flights": 6,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 2,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65D": 1,
+        "HOT3_MBDA": 1
+      },
+      "weapons_total": 2
+    },
+    "Vopazo - New player": {
+      "coalition": "red",
+      "flights": 4,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "WOLFI": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Werder Brasil": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Weyland": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Wicc": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "XGC RogueNation": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "Xanderek": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "ZIPPO1-6": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AIM_54C_Mk60": 1
+      },
+      "weapons_total": 1
+    },
+    "Zebakot": {
+      "coalition": "blue",
+      "flights": 15,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 1,
+      "ag_kills": 5,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 11,
+        "AGM_154A": 15,
+        "AIM_120C": 14,
+        "M256_120_AP": 6
+      },
+      "weapons_total": 46
+    },
+    "Zee Pet": {
+      "coalition": "blue",
+      "flights": 5,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 8,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_114": 7,
+        "AGM_114K": 6
+      },
+      "weapons_total": 13
+    },
+    "Zonndaz": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "[Dow]Net_Man": {
+      "coalition": "blue",
+      "flights": 131,
+      "aa_kills_human": 19,
+      "aa_kills_ai": 5,
+      "ag_kills": 83,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "ADM_141A": 18,
+        "AGM_154": 7,
+        "AGM_65F": 23,
+        "AGM_88": 50,
+        "AIM-9P5": 1,
+        "AIM_120": 2,
+        "AIM_120C": 66,
+        "AIM_9X": 1,
+        "GBU_31": 1,
+        "GBU_31_V_2B": 3,
+        "GBU_38": 141,
+        "HYDRA_70_M151": 64,
+        "Mistral": 9
+      },
+      "weapons_total": 386
+    },
+    "[NOSIG] CAVOK": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "aleski": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "black hawk": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 4
+      },
+      "weapons_total": 4
+    },
+    "cSergant": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "capt.skyfire": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "kaiser": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "lolo1208": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "lolo7680": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "mavOnSu25": {
+      "coalition": "red",
+      "flights": 7,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "maverick": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "pitsa": {
+      "coalition": "red",
+      "flights": 2,
+      "aa_kills_human": 1,
+      "aa_kills_ai": 0,
+      "ag_kills": 3,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_88": 4,
+        "AIM_120C": 3,
+        "GBU_38": 6
+      },
+      "weapons_total": 13
+    },
+    "recheck19": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "sMoKe": {
+      "coalition": "red",
+      "flights": 26,
+      "aa_kills_human": 4,
+      "aa_kills_ai": 0,
+      "ag_kills": 7,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "AGM_65H": 6,
+        "AGM_65K": 1,
+        "AGM_88": 5,
+        "AIM_120C": 3,
+        "C_13": 20,
+        "C_8": 80,
+        "GBU_38": 13,
+        "P_27PE": 4,
+        "P_27TE": 1,
+        "P_73": 3
+      },
+      "weapons_total": 136
+    },
+    "spicy 1-1": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 1,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "GBU_32_V_2B": 2
+      },
+      "weapons_total": 2
+    },
+    "verzillander": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "viper37": {
+      "coalition": "red",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "wendigo-1": {
+      "coalition": "blue",
+      "flights": 3,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    },
+    "{TFT}Msharii": {
+      "coalition": "blue",
+      "flights": 1,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {
+        "GBU_31_V_3B": 4
+      },
+      "weapons_total": 4
+    },
+    "中国玩家": {
+      "coalition": "blue",
+      "flights": 2,
+      "aa_kills_human": 0,
+      "aa_kills_ai": 0,
+      "ag_kills": 0,
+      "gg_kills": 0,
+      "routes_set": 0,
+      "farps_built": 0,
+      "weapons_fired": {},
+      "weapons_total": 0
+    }
+  }
+}
